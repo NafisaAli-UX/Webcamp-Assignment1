@@ -1,0 +1,203 @@
+* {
+    margin: 50;
+    padding: 50;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: white;
+    color: #222;
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background: #fff;
+    font-size: 24px;
+}
+
+.logo img {
+    width: 120px;
+    height: auto;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    padding: 50px;
+    background: #ffecec;
+    align-items: center;
+}
+
+.hero-text h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.hero-text p {
+    margin-bottom: 10px;
+}
+
+.price {
+    font-size: 22px;
+    font-weight: bold;
+    color: #ff3e89;
+}
+
+.btn {
+    background: #ff3e89;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    margin-top: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.hero-img img {
+    width: 350px;
+}
+
+/* Categories */
+.categories {
+    padding: 50px;
+}
+
+.category-box {
+    display: flex;
+    gap: 20px;
+}
+
+.cat {
+    padding: 25px 30px;
+    color: #fff;
+    font-size: 22px;
+    border-radius: 12px;
+    flex: 1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cat img {
+    width: 50px;
+    height: auto;
+}
+
+.watch {
+    background: orange;
+}
+
+.bag {
+    background: hotpink;
+}
+
+.shoes {
+    background: blue;
+}
+
+/* Products */
+.products {
+    padding: 50px;
+}
+
+.product-container {
+    display: flex;
+    gap: 20px;
+}
+
+.product-card {
+    width: 33%;
+    padding: 20px;
+    text-align: center;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    color: #222;
+}
+
+.price-1 {
+    font-size: 22px;
+    font-weight: bold;
+    color: #222;
+}
+
+.btn1 {
+    background: #222;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    margin-top: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+    align-items: center;
+    gap: 4px;
+}
+
+.product-card img {
+    width: 200px;
+}
+
+/* Newsletter */
+.newsletter {
+    background: #ffecec;
+    padding: 50px;
+    text-align: center;
+}
+
+.newsletter-box {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.newsletter-box input {
+    padding: 10px;
+    width: 250px;
+    border-radius: 5px;
+    border: 1px solid #aaa;
+}
+
+/* Responsive Design */
+/* Laptop */
+@media (max-width: 1200px) {
+    .hero-text h1 {
+        font-size: 32px;
+    }
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .category-box,
+    .product-container {
+        flex-wrap: wrap;
+    }
+
+    .product-card {
+        width: 100%;
+    }
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+    .category-box {
+        flex-direction: column;
+    }
+
+    .newsletter-box {
+        flex-direction: column;
+    }
+
+    .newsletter-box input,
+    .newsletter-box button {
+        width: 100%;
+    }
+}
